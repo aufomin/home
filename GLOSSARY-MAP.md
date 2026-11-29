@@ -4,4 +4,4 @@ Each case keeps its own glossary at `cases/<case>/GLOSSARY.md`. Read the relevan
 
 ## Cases
 
-No case glossaries exist yet. When creating one, add a link here in the form `[Case name](cases/<case>/GLOSSARY.md)`.
+- [Process Panel](cases/process-panel/GLOSSARY.md)

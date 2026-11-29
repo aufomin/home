@@ -5,7 +5,7 @@ This is my Agent Kit, a shared harness for any project. The root is for reusable
 - **Shared skills:** `.agents/skills/` contains the project-local skill copies.
 - **Agent settings:** `docs/agents/` defines the issue tracker, triage labels, and domain-document conventions.
 - **Current case:** Keep case-specific decisions and glossaries under `cases/<case>/`.
-- **Process Panel case:** Use `cases/process-panel/` for decisions and domain documentation specific to Process Panel.
+- **Process Panel case:** Use `cases/process-panel/` for case decisions and domain documentation. Read [Process Panel launch instructions](cases/process-panel/AGENTS.md) when implementing, running, or verifying the panel.
 
 ## Language
 
